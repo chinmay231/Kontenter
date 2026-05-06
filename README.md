@@ -1,3 +1,8 @@
+The creater is working on another project at the moment, This is also in the WIP Pipeline. 
+
+
+
+
 # Kontenter
 
 Kontenter is an independent product for turning scripts, narration, reference images, and brand rules into short informative videos.
